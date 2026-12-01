@@ -1,70 +1,30 @@
-# Kage
+<h1 align="center">Prashanth Kumar Reddy · Portfolio</h1>
 
-An interactive five-chapter night walk through a Kyoto mountain temple, rendered live in Three.js and layered with cinematic generated imagery.
+<p align="center">
+  Software engineer, full-stack & AI systems. A one-page portfolio rendered live in WebGL.
+</p>
 
-[**View the live project**](https://mengto.github.io/kage/) · [**View the source**](https://github.com/MengTo/kage) · [**Read the build prompt**](PROMPT.md)
+<p align="center">
+  <a href="https://prashanth-k-r.vercel.app"><img src="https://img.shields.io/badge/Visit%20site-087AFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit site" /></a>
+  <a href="assets/Prashanth-Reddy-Resume.pdf"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+</p>
 
-![Kage preview](assets/kage-preview.webp)
+---
 
-## What it does
+### What's inside
 
-- Moves a live WebGL camera through a mountain temple as the page scrolls.
-- Combines procedural architecture, lantern light, fog, rain, drifting leaves, a vermilion moon, and a restrained bloom pipeline.
-- Layers editorial typography, generated scene plates, and alpha-preserving WebP foreground elements over the 3D world, with section-specific fade and blur transitions.
-- Includes chapter navigation, a responsive mobile layout, reduced-motion behavior, and a custom cursor for precise pointer devices.
+- **Cinematic scroll:** a live Three.js scene the camera moves through as you scroll
+- **Projects:** [Praahis](https://github.com/prashanth-k-1/praahis), my restaurant OS, plus AI and full-stack work
+- **Small touches:** a live Tirupati clock, chapter navigation, a reduced-motion mode and a mobile layout
+- **No build step:** plain HTML, CSS and JavaScript with three.js
 
-## How it is made
-
-Kage is a deliberately small static site. `index.html` contains the document structure, CSS, procedural scene construction, scroll choreography, and interaction logic. A vendored Three.js r149 build provides WebGL rendering without a package manager or build step.
-
-The temple, torii, lanterns, moon, terrain, rain, leaves, fog, and post-processing are constructed at runtime. Optimized WebP scene plates and foreground cutouts sit in normal HTML layers, giving the page its collage-like depth while keeping the camera path and lighting live.
-
-## Build or remix it
-
-The portable implementation brief in [PROMPT.md](PROMPT.md) describes the scene structure, layout system, motion language, and quality constraints needed to rebuild or reinterpret the experience.
-
-## Run locally
-
-From the repository root, run:
+### Run it locally
 
 ```bash
-python3 -m http.server 4173 --bind 127.0.0.1
+npx serve .
 ```
 
-Then visit [http://127.0.0.1:4173/](http://127.0.0.1:4173/).
+### Credits
 
-There is no build step, environment variable, analytics script, or runtime network dependency. Python is used only to serve the static files locally; any equivalent static server will work.
-
-## Project structure
-
-```text
-kage/
-├── index.html
-├── PROMPT.md
-├── README.md
-├── assets/
-│   └── kage-preview.webp
-└── secret-pathways-assets/
-    ├── fonts.css
-    ├── three.min.js
-    ├── generated/
-    └── foreground/png/
-```
-
-## Design and attribution
-
-Kage is an original, independent design study inspired by Japanese temple architecture and night gardens. It is not affiliated with a specific temple, cultural institution, or tourism organization.
-
-The cinematic scene plates and foreground artwork were generated for this project using GPT Image 2, then art-directed and composed with the live Three.js scene. The vendored Three.js r149 build retains its MIT license notice and copyright attribution.
-
-## More projects
-
-Other single-file experiments in the same vein — no build step, no framework, everything in one HTML document.
-
-- [**Complete Shelf**](https://mengto.github.io/complete-shelf/) — an original Three.js library of seven interactive clothbound hardcovers. · [source](https://github.com/MengTo/complete-shelf)
-- [**Sketchbook**](https://mengto.com) — a page-flipping sketchbook of Singapore: drag to turn the page, drag the magnifier across it. · [source](https://github.com/MengTo/sketchbook)
-- [**Agent Skills**](https://github.com/MengTo/Skills) — the reusable skill library these pages are built with, including the [falling leaves](https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/falling-leaves) and [pointer trail](https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/pointer-trail-emitter) techniques extracted from Kage.
-
-## License
-
-No license is currently granted for reuse or redistribution of the original Kage code or artwork. The third-party Three.js runtime remains covered by its included MIT license notice.
+The WebGL scene and generated scene art are adapted from the **Kage** template by [Meng To](https://github.com/MengTo/kage).
+Content, projects and copy are my own.
